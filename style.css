@@ -1,0 +1,284 @@
+/* ===== WARNA (variabel agar mudah diganti) ===== */
+:root {
+  --sage: #a9c5b0;
+  --sage-tua: #5b7a63;
+  --mint: #d8ecdc;
+  --pastel: #b7d3bd;
+  --cream: #fbf6e9;
+  --putih: #ffffff;
+}
+
+/* ===== PENGATURAN UMUM ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth; /* scroll halus saat klik menu */
+}
+
+body {
+  font-family: "Poppins", "Segoe UI", Arial, sans-serif;
+  background-color: var(--cream);
+  color: var(--sage-tua);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* Pembungkus agar isi website rapi di tengah */
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Judul tiap section */
+.judul-section {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+.sub-judul {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+/* ===== HEADER ===== */
+.header {
+  background-color: var(--putih);
+  position: sticky; /* header tetap di atas saat scroll */
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 2px 10px rgba(91, 122, 99, 0.12);
+}
+
+.header-isi {
+  display: flex; /* Flexbox: logo kiri, menu kanan */
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 14px 0;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: var(--sage-tua);
+}
+
+.menu a {
+  color: var(--sage-tua);
+  margin-left: 18px;
+  font-weight: 500;
+  padding-bottom: 3px;
+  border-bottom: 2px solid transparent;
+  transition: 0.3s;
+}
+
+/* Efek hover menu */
+.menu a:hover {
+  border-bottom: 2px solid var(--sage);
+}
+
+/* ===== HERO ===== */
+.hero {
+  background-color: var(--mint);
+  text-align: center;
+  padding: 90px 0;
+}
+
+.label {
+  display: inline-block;
+  background-color: var(--putih);
+  padding: 4px 16px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  margin-bottom: 16px;
+}
+
+.hero h1 {
+  font-size: 2.4rem;
+  max-width: 650px;
+  margin: 0 auto 16px;
+  line-height: 1.3;
+}
+
+.hero-teks {
+  max-width: 500px;
+  margin: 0 auto 28px;
+}
+
+/* Tombol Shop Now */
+.tombol {
+  display: inline-block;
+  background-color: var(--sage-tua);
+  color: var(--putih);
+  padding: 12px 32px;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.tombol:hover {
+  background-color: var(--sage);
+  transform: translateY(-3px); /* tombol naik sedikit */
+}
+
+/* ===== PRODUCTS ===== */
+.produk {
+  padding: 70px 0;
+}
+
+/* Grid: 3 kolom di laptop */
+.grid-produk {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.kartu {
+  background-color: var(--putih);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(91, 122, 99, 0.12);
+  transition: 0.3s;
+}
+
+/* Efek hover kartu */
+.kartu:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 24px rgba(91, 122, 99, 0.22);
+}
+
+.kartu img {
+  width: 100%;
+  display: block;
+}
+
+.kartu-isi {
+  padding: 18px;
+  text-align: center;
+}
+
+.kartu-isi h3 {
+  margin-bottom: 4px;
+}
+
+.harga {
+  font-weight: bold;
+  color: #3f5c47;
+  margin-bottom: 6px;
+}
+
+.deskripsi {
+  font-size: 0.9rem;
+  margin-bottom: 14px;
+}
+
+/* Tombol Buy Now */
+.tombol-beli {
+  display: inline-block;
+  background-color: var(--pastel);
+  color: var(--sage-tua);
+  padding: 8px 24px;
+  border-radius: 20px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.tombol-beli:hover {
+  background-color: var(--sage-tua);
+  color: var(--putih);
+}
+
+/* ===== ABOUT ===== */
+.about {
+  background-color: var(--putih);
+  padding: 70px 0;
+}
+
+.about-isi {
+  max-width: 700px;
+  text-align: center;
+}
+
+.about-isi .judul-section {
+  margin-bottom: 18px;
+}
+
+/* ===== CONTACT ===== */
+.contact {
+  padding: 70px 0;
+}
+
+/* Grid: 4 kolom di laptop */
+.grid-kontak {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.kotak-kontak {
+  background-color: var(--mint);
+  padding: 22px 12px;
+  border-radius: 18px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.kotak-kontak:hover {
+  background-color: var(--pastel);
+  transform: translateY(-5px);
+}
+
+.kotak-kontak h3 {
+  margin-bottom: 6px;
+  font-size: 1.05rem;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  background-color: var(--sage);
+  color: var(--putih);
+  text-align: center;
+  padding: 20px;
+}
+
+/* ===== RESPONSIF: TABLET ===== */
+@media (max-width: 900px) {
+  .grid-produk {
+    grid-template-columns: repeat(2, 1fr); /* 2 kolom */
+  }
+  .grid-kontak {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ===== RESPONSIF: HP ===== */
+@media (max-width: 600px) {
+  .header-isi {
+    justify-content: center;
+    text-align: center;
+  }
+  .menu {
+    margin-top: 8px;
+  }
+  .menu a {
+    margin: 0 8px;
+  }
+  .hero {
+    padding: 60px 0;
+  }
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+  .grid-produk {
+    grid-template-columns: 1fr; /* 1 kolom */
+  }
+}
